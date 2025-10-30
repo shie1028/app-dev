@@ -1,5 +1,3 @@
-# App-Dev: README Edits
-
 ## My Favorite Series: Money Heist (La Casa de Papel)
 
 **Money Heist** is a gripping Spanish crime drama about a group of robbers with codenames, led by a mastermind known as The Professor. They execute two major heists—one on the **Royal Mint of Spain** and one on the **Bank of Spain**.
